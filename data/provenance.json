@@ -1,0 +1,49 @@
+{
+  "data_type": "self-collected",
+  "method": "Telethon (Telegram API), public channels only; anonymized at collection",
+  "collected_on": "2026-12-20",
+  "post_date_range": [
+    "2026-07-28",
+    "2026-12-20"
+  ],
+  "channels": {
+    "afriworkamharic": {
+      "posts_seen": 1000,
+      "kept": 999,
+      "mean_ethiopic_ratio": 0.39
+    },
+    "sera7": {
+      "posts_seen": 1000,
+      "kept": 92,
+      "mean_ethiopic_ratio": 0.15
+    },
+    "hahujobs": {
+      "posts_seen": 1000,
+      "kept": 172,
+      "mean_ethiopic_ratio": 0.14
+    },
+    "Ethiojob1Vacancy": {
+      "posts_seen": 1000,
+      "kept": 23,
+      "mean_ethiopic_ratio": 0.14
+    }
+  },
+  "total_after_dedup": 1091,
+  "per_channel_after_dedup": {
+    "afriworkamharic": 957,
+    "sera7": 61,
+    "hahujobs": 52,
+    "Ethiojob1Vacancy": 21
+  },
+  "masked": [
+    "phone numbers",
+    "emails",
+    "URLs",
+    "@handles"
+  ],
+  "not_stored": [
+    "user ids",
+    "usernames",
+    "profile data"
+  ]
+}

@@ -6,8 +6,8 @@ Entities: `JOB_TITLE`, `COMPANY`, `LOCATION`.
 Compares **rule-based**, **CRF** and **AfroXLMR** (`Davlan/afro-xlmr-base`) taggers, evaluated in-distribution
 and **across channels**, with an ethical audit (bias, privacy, script gap) and proposed mitigations.
 
-> Course: **[COURSE CODE]** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **[NAME, ID]** · Instructor: **[NAME]**
-> Repository: **[GITHUB URL]**
+> Course: **ArIn7017** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **[NAME, ID]** · Instructor: **DrGirma Neshir**
+> Repository: **https://github.com/Hailion/amharic-job-post-ner**
 
 ## Data Source
 
@@ -34,7 +34,7 @@ limitation, see the ethical audit. Nothing about message authors is stored (no u
 `<PHONE>`, `<EMAIL>`, `<URL>`, `<HANDLE>`. **Names of private individuals are not masked** and may remain in post text.
 
 **Use and license.** The posts belong to their original publishers. The dataset is shared **for academic evaluation only**,
-not for redistribution or commercial use. Owners who want a post removed can open an issue: **[CONTACT]**.
+not for redistribution or commercial use. Owners who want a post removed can open an issue: **haileamlakgashaw@gmail.com**.
 The code is released under the MIT license **[confirm with your instructor]**.
 
 ### Annotation process

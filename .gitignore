@@ -1,0 +1,10 @@
+
+*.session
+*.session-journal
+.env
+venv/
+__pycache__/
+out_*/
+*_backup.csv
+data/annotation_sheet_0.xlsx
+.ipynb_checkpoints/

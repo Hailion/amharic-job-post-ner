@@ -1,0 +1,62 @@
+id,channel,JOB_TITLE,COMPANY,LOCATION,keep,notes
+957,sera7,ጀማሪ ሚክሰር ኦፕሬተር ||| ጀማሪ ቅርጽ ማውጫ ኦፕሬተር ||| የምርት ሠራተኛ 1 ለኦቨን አቅራቢ ||| መካከለኛ ማኮፈሻ ኦፕሬተር ||| ዳቦ ጫኝና ክሬት አውራጅ ሠራተኛ 1 ||| ዳቦ ቆጣሪ እና ደርዳሪ ሠራተኛ 1 ||| መለዋወጫ ዕቃ ስቶር ኪፐር ||| ሁለገብ የጥገና እና እድሳት ባለሙያ ||| ረዳት ሁለገብ የጥገና እና እድሳት ባለሙያ,የአዲስ አበባ ንግድ ሥራዎች ድርጅት ብርሃን የምግብ ማቀነባበሪያ ፋብሪካ ||| የአዲስ አበባ ንግድ ሥራዎች ድርጅት ||| ብርሃን የምግብ ማቀነባበሪያ ፋብሪካ,ኮተቤ,1,multi-position list; nested company names; Addis Ababa only inside company name
+958,sera7,አካውንታንት/ማርኬቲንግ ||| ሹፌር ||| ስልክ ኦፕሬተር እና ጉዳይ አስፈፃሚ ||| መኪና አጣቢ ||| ሽያጭ ሰራተኛ ||| ኢንጅነሪንግ በሁሉም ዘርፍ ||| የባስ ትኬት ቆራጭ ||| ሞተረኛ ||| ማናጀር /ሱፐረባይዘር ||| ካሼሪ/ሪሴብሽን ||| ፅዳት እና ተላላኪ ለባንክ ||| ጫኝና አውራጅ ||| ጫማ ፋብሪካ ሁለገብ ||| እስፖንጅ ፋብሪካ ሁለገብ ||| ወረቀት ፋብሪካ ሁለገብ ||| ከረሜላ እና ብስኩት ፋብሪካ በሁለገብ ||| ለስላሳ ፋብሪካ,,,1,"aggregator list, no employer named; office address not tagged"
+959,sera7,የቀን ሠራተኛ ||| Daily Laborer ||| ረዳት አናጺ ||| Assistant Carpenter ||| ዋና አናጺ ||| Main Carpenter,ኦቪድ ሆልዲንግስ ||| OVID Holdings,በመገናኛ,1,"area given, no city; prefix በ kept inside span"
+960,sera7,Engilsh መምህር ||| ስልክ ኦፕሬተር ለNGO ||| ስልክ ኦፕሬተር ለድርጅት(ለፋብሪካ) ||| ሪሴብሽን ለሆቴል ||| ሻይ ቅጠል ማሸግ ||| ነርስ ||| የሒሳብ ሰራተኛ ||| አካውንቲግ ||| ማናጅመንት ||| መረጃ ሰብሳቢ ||| ኢኮኖሚክስ ||| ለጠበቃ ቢሮ ፀሀፊ ||| ካሸር ||| ፍብሪካ ለይ ማሸግ,,,1,"aggregator list, no employer"
+961,sera7,,,,0,ad space
+962,sera7,ኢኮኖሚክስ ||| እስተሽነሪ ቤት ፀሀፊ ||| ብርጭቆ ፍብሪካ ||| ስልክ ኦፕሬተር (ለንግድ ድርጅት) ||| ሪሴብሽን/ለአጀንሲ ||| ጉ/ማስፈፀም ||| ቸኮሌት ፍብሪካ ||| የሒሳብ ሰራተኛ ||| አንፖል ፍብሪካ ||| ሽያጭ(outdor) ||| ሴልስ ፕሮሞሽን ||| ሱፐር ማርኬት ሽያጭ ||| ቢዝነስ ማናጅመንት ||| ሪሴፕሽን ||| ትኬተር/ለባስ ||| ኦፕሬተር/ለውጭ ድርጅት ||| ማርኬቲንግ ማናጅመንት ||| ለስላሳ ፋብሪካ,,አ/አ,1,aggregator list; አ/አ = Addis Ababa
+963,sera7,,ኢትዮጵያ መንገግዶች አስተዳደር ||| ለኢትዮጵያ መንገዶች አስተዳደር,,1,no title in post; company spelled two ways
+964,sera7,ሽያጭ ||| ሹፌር ||| ጉዳይ ማስፈፅም ||| ክኒሊክ ላይ እሪሴብሽን ||| ቸኮሊት ፋብሪካ ||| ማርኬቲግ ||| አካውቲግ ||| መስተግዶ ||| ለውጪ ድርጅት ኦፕሪተር ||| ኢዱስትሪ ላይ ተላላኪ ||| ተላላኪ ||| ሆቴል ሱፐርቫይዘር ||| ወይተር ዳልቨር ||| ዋና እና እረዳት ሼፍ ||| ካሸር ||| እሪሴብሽን ||| ሻምቦ አጣቢ,,አ/አ,1,"aggregator list, no employer"
+965,sera7,የስካውት ||| የመኪና ሹፌር,Yango by መልከ ||| Yango,ባህር ዳር,1,
+966,sera7,Clinical Pharmacy Specialist I ||| ክሊኒካል ፋርማሲ ፕሮፌሽናል ስፔሻሊስት I ||| Pharmaceutical Supply Chain Specialist I ||| ፋርማሲዩቲካል ሰፕላይ ቼይን ፕሮፌሽናል ስፔሻሊስት I ||| Surgical Nurse Specialist I ||| ቀዶ ህክምና ነርስ ፕሮፌሽናል I ||| Biomedical Engineer ||| ባዮሜዲካል ኢንጂነር ||| Physiotherapy Specialist I ||| ፊዚዮቴራፒ ፕሮፌሽናል ስፔሻሊስት I ||| Speech and Language Therapy Specialist ||| ስፒችና ላንጉጅ ቴራፒ ፕሮፌሽናል ||| Level 4 Health Informatics Technician II ||| ደረጃ 4 ሄልዝ ኢንፎርማቲክስ ቴክኒሽያን II ||| Level 4 Biomedical Equipment Technician ||| ደረጃ 4 ባዮሜዲካል መሳሪያዎች ቴክኒሽያን ||| Level 4 Autoclave Sterilization Technician ||| ደረጃ 4 አውቶክሌቭ ስትሪላይዜሽን ቴክኒሽያን ||| Level 4 Optometry Technician ||| ደረጃ 4 ኦፕቶሜትሪ ቴክኒሽያን,Hawassa University,,1,English + Amharic version of each title listed separately
+967,sera7,,,,0,CV service ad
+978,sera7,,,,0,CV service ad
+981,sera7,,,,0,CV service ad
+968,sera7,,,,0,not a job ad
+969,sera7,,,,0,free course ad
+970,sera7,,,,0,"stub, details in image, no entities"
+971,sera7,,,,0,"stub, details in image, no entities"
+979,sera7,,,,0,"stub, details in image, no entities"
+972,sera7,,አባይ ቲቪ,,1,voice-acting casting call; no job title
+973,sera7,,,,0,ad space
+974,sera7,,,,0,"tail fragment, no entities"
+975,sera7,ቢሮ መሐንዲስና ቡድን አስተባባሪ,ኅብር ኮንስትራክሽን ኮርፖሬሽን,,1,work place is 'project'; registration city not tagged
+976,sera7,,,,0,channel notice
+977,sera7,,,,0,ad
+983,sera7,,,,0,ad
+980,sera7,,,,0,no employer or titles
+982,sera7,የኢንዱስትሪ ፍሳሽ አያያዝ ቡድን መሪ,የኢንዱስትሪ ፓርኮች ልማት ኮርፖሬሽን,ሀዋሳ ልዩ ኢኮኖሚ ዞን,1,
+984,sera7,,የፌዴራል ሲቪል ሰርቪስ ኮሚሽን ||| ለመንግስት ግዥና ንብረት ባለሥልጣን,,1,recruiter + employer both tagged; no titles in text
+986,sera7,,የፌዴራል ሲቪል ሰርቪስ ኮሚሽን ||| ለመንግስት ግዥና ንብረት ባለሥልጣን,,1,recruiter + employer both tagged; no titles in text
+985,sera7,የፋይናንስ ምረቃ ሰልጣኞች ፕሮግራም ||| Finance Graduate Trainee Program,የሀይኔኬን ኢትዮጵያ ||| Heineken Ethiopia,በበደሌ ||| በሐረር ||| በቂሊንጦ,1,prefix በ kept inside span
+987,sera7,የጤና ባለሙያዎች,እሌኒ መሐሙድ መታሰቢያ ሆስፒታል,,1,
+988,sera7,,,,0,channel promo
+989,sera7,"Manager, IT Service Management ||| Senior Credit and Financing Analyst",አማራ ባንክ ||| አማራባንክ ||| AmharaBank,,1,
+990,sera7,Animal Science / Production ||| Civics and Ethical Education ||| Computer Science ||| Agri-Business and Value Chain ||| Rural Development / Agricultural Extension ||| Agricultural Economics ||| Agricultural Machinery and Equipment Operation and Maintenance ||| Animal Health,የሥራና ክህሎት ሚኒስቴር,,1,vacancies are fields of study
+991,sera7,,,,0,channel promo
+992,sera7,,ለአዲስ አበባ ሳይንስና ቴክኖሎጂ ዩኒቨርሲቲ,,1,no titles in text
+993,sera7,Mine Engineer ||| Geologist ||| Mineral Processing & Metallurgy Engineer ||| Chemical Engineer ||| Mechanical Engineer ||| Automotive Engineer/Technologist ||| Auto Electrical Engineer ||| Electrical Engineer ||| Industrial Safety Engineer ||| Human Resource Officer ||| Accountant ||| Chemist ||| Surveying Engineer ||| Environmental Engineer,ሚድሮክ ጎልድ ማይን PLC ||| ሚድሮክ ጎልድ ማይን ኃ.የተ.የግ.ማ,መተከል ||| ጎሎል,1,
+994,sera7,ጥበቃ,lion_security_service_plc,,1,hashtag without #; office address not tagged
+995,sera7,,,,0,no entities
+996,sera7,,,,0,"scholarship, not a job"
+997,sera7,,,,0,fragment
+998,sera7,,,,0,channel promo
+999,sera7,የቅድመ ዲዛይን ጥንት ቡድን መሪ ||| ዲዛይን ዝግጅት ቡድን መሪ ||| ሲኒየር ዲዛይን ዝግጅት ስትራክቸራል እንጅነር ||| ሲኒየር ዲዛይን ዝግጅት አርክቴክት ||| ዲዛይን ግምገማ ማጽደቅና ውል አስተዳደር ቡድን መሪ ||| የኮንስትራክሽን ማሽን ኦፕሬተር III ||| ታወር ክሬን ኦፕሬተር ||| ሲኒየር የሰው ሀብት ልማትና የሰራተኛ ስራ አፈጻጸም ምዘና ክትትል ኦፈሰር ||| ሊድ የሰው ሀብት አስተዳደር መረጃ ኦፈሰር ||| የሰራተኛ ሪከሮድና ምሀደር ስልትን III ||| የግንባታ ግብአት ምዝገባና ቁጥጥር ኦፈሰር III,Addis Ababa City Administration Construction Design Construction and Consulting,,1,city only inside company name
+1000,sera7,,,,0,no entities
+1001,sera7,የህግ ባለሙያ IV,Federal_civil_service_commission,Addis_Ababa,1,hashtag forms
+1002,sera7,,,,0,channel promo
+1003,sera7,,,,0,no entities
+1004,sera7,,,,0,application instructions only
+1005,sera7,,,,0,application instructions only
+1006,sera7,,,,0,scholarship
+1007,sera7,,,,0,scholarship
+1008,sera7,ለየክፍለ ከተማ ወላጆች የምክርና አቅም ግንባታ (ፓረንታል ኮቺንግ) አገልግሎት ድጋፍና ክትትል ባለሙያ III ||| ለወረዳ ወላጆች የምክርና አቅም ግንባታ(ፓረንታል ኮቺንግ) አገልግሎት ድጋፍና ክትትል ሱፐርቫይዘር ||| ለጽዳት ሠራተኛ III ||| Regional TB Laboratory System Strengthening & EQA Manager,በአዲስ አበባ ጤና ቢሮ,,1,prefixes ለ and በ kept inside span
+1009,sera7,,,,0,link clarification
+1010,sera7,,,,0,application instructions only
+1011,sera7,,,,0,greeting
+1012,sera7,ሲቪል መሐንዲስ / አካውንቲንግ ኤክስፐርት ||| ድራፍት ፐርሰን ||| አርክቴክት,,አዲስ አበባ,1,employer not named
+1013,sera7,,,,0,"training, not a job"
+1014,sera7,,,,0,registration notice only
+1015,sera7,,,,0,greeting
+1016,sera7,,,,0,fragment
+1017,sera7,ኤክስካቫተር ኦፐሬተር ||| ሮለር ኦፐሬተር ||| ሎደር ኦፐሬተር ||| ግሬደር ኦፐሬተር ||| ዶዘር ኦፐሬተር ||| የ ገልባጭ አሽከርከሪ ||| ውሃ ቦቲ አሽከርከሪ,ቻይና ኮሙኒኬሽን ኮንስትራክሽን ኮምፒኒ ||| CCCC,ቢሾፍቱ,1,

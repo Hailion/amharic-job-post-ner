@@ -1,4 +1,4 @@
-# Amharic Job-Post NER
+﻿# Amharic Job-Post NER
 
 Named entity recognition for **code-mixed Amharic job posts** from public Telegram channels.
 Entities: `JOB_TITLE`, `COMPANY`, `LOCATION`.
@@ -6,7 +6,7 @@ Entities: `JOB_TITLE`, `COMPANY`, `LOCATION`.
 Compares **rule-based**, **CRF** and **AfroXLMR** (`Davlan/afro-xlmr-base`) taggers, evaluated in-distribution
 and **across channels**, with an ethical audit (bias, privacy, script gap) and proposed mitigations.
 
-> Course: **ArIn7017** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **[NAME, ID]** · Instructor: **DrGirma Neshir**
+> Course: **ArIn7017** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **Haileamlak Gashaw Alebachew, GSR0079/19** · Instructor: **Girma N. Alemneh (Ph.D)**
 > Repository: **https://github.com/Hailion/amharic-job-post-ner**
 
 ## Data Source
@@ -17,35 +17,33 @@ and **across channels**, with an ethical audit (bias, privacy, script gap) and p
 |---|---|
 | Method | Telegram API via Telethon (`scripts/collect_jobs.py`), **public channels only** |
 | Channels | `afriworkamharic`, `sera7`, `hahujobs`, `Ethiojob1Vacancy` |
-| Collection date | **[from data/provenance.json → collected_on]** |
-| Post date range | **[from data/provenance.json → post_date_range]**. Note: `afriworkamharic` covers only 5-20 Dec 2026 (the script stops at 1,000 posts per channel). |
+| Collection date | 20 December 2026 |
+| Post date range | 28 July to 20 December 2026 (as recorded in `data/provenance.json`). Note: `afriworkamharic` covers only 5-20 Dec 2026 (the script stops at 1,000 posts per channel). |
 | Collected | 1,091 unique posts after de-duplication (`data/jobs_raw_anonymized.csv`) |
 | Annotated | 600 posts sampled for annotation (all non-template posts + a random sample of `afriworkamharic`), seed 42 |
 | Final labeled set | 557 posts (`data/ner_bio.jsonl`): 917 `JOB_TITLE`, 438 `COMPANY`, 537 `LOCATION` mentions |
-| Excluded | `Ethiojob1Vacancy` (not job ads: scam warnings, promotions, exam results) and 35 sampled posts marked `keep = 0` (promotions, scholarships, greetings, fragments). Reasons are in the `notes` column. |
+| Excluded | `Ethiojob1Vacancy` (not job ads: scam warnings, promotions, exam results) and 43 of the 600 sampled posts marked `keep = 0` in total (35 `sera7`, 7 `hahujobs`, 1 `afriworkamharic`). Reasons are in the `notes` column. |
 
 Labeled posts per channel: `afriworkamharic` 486, `hahujobs` 45, `sera7` 26.
 
 **Consent / permission.** Only publicly readable channel content was collected through the official API, with no private
 chats or login-gated groups. No consent was requested from channel owners or from the people named in posts. This is a
-limitation, see the ethical audit. Nothing about message authors is stored (no user IDs, usernames or profile data).
+limitation, see the ethical audit. Telegram author user IDs, usernames and profile metadata were not collected. However, names and other identifying information may appear in the post text.
 
 **Anonymization at collection time.** Phone numbers, e-mail addresses, URLs and @handles are replaced by
 `<PHONE>`, `<EMAIL>`, `<URL>`, `<HANDLE>`. **Names of private individuals are not masked** and may remain in post text.
+The saved pre-release privacy audit record reports landline-like phone numbers in 7 baseline posts (8 matched regions). It records that these were masked before release. The saved audit record reports zero residual matches for the selected email, landline, mobile, and honorific-name patterns in the final release. This does not guarantee removal of all personally identifying information.
 
-**Use and license.** The posts belong to their original publishers. The dataset is shared **for academic evaluation only**,
-not for redistribution or commercial use. Owners who want a post removed can open an issue: **haileamlakgashaw@gmail.com**.
-The code is released under the MIT license **[confirm with your instructor]**.
+**Use and license.** The posts belong to their original publishers. No separate dataset license is asserted. Do not assume that public availability grants permission to redistribute or commercially use the posts. For removal requests, contact haileamlakgashaw@gmail.com or open a GitHub issue.
 
 ### Annotation process
 - Guidelines: `data/annotation_guidelines.md` (includes the consistency rules decided during annotation).
 - Template posts (`afriworkamharic`, `hahujobs`) were **pre-filled by rules** (`scripts/pretag.py`) and corrected by hand.
-  The annotator changed ~9% of the title and ~2% of the company pre-tags on `afriworkamharic`
-  **[update these figures from your final sheet]**.
+  On the 487 sampled `afriworkamharic` posts, the final sheet differs from the pre-tags in 45 titles (9%), 12 companies (2%) and 0 locations.
 - A batch of 61 free-text posts was **drafted with LLM assistance** and verified against the post text
   (`scripts/build_corrections.py`, `data/corrections_batch1.csv`). Every label string is checked to appear verbatim in its post.
 - Final labels: `data/annotation_sheet.xlsx` → converted to token-level BIO tags by `scripts/to_bio.py`.
-- **Inter-annotator agreement:** **[TODO: a second annotator labels 60 random posts; report agreement here]**
+- **Inter-annotator agreement:** Not measured (single annotator). This is a limitation.
 
 **Known data limitations.** The data is code-mixed: ~93% of company and ~72% of job-title spans are in Latin script,
 while ~91% of locations are in Amharic script. One channel (`afriworkamharic`) dominates and posts follow a template,
@@ -61,40 +59,40 @@ and the 26 `sera7` posts are too few for stable per-channel scores.
 
 ## Results
 
-**[TODO: paste the tables from `results/overall.csv`, `per_entity.csv`, `per_channel.csv`, `per_script.csv` after the Colab run.]**
+Entity-level micro F1. AfroXLMR is mean ± standard deviation over 4 seeds; the other models are deterministic.
 
-| Model | Split A F1 | Split B F1 |
+| Model | Split A (random) | Split B (new channels) |
 |---|---|---|
-| Rules (channel-specific) | | |
-| CRF | | |
-| AfroXLMR | | |
+| Rules (channel-specific) | 0.876 | 0.556 |
+| CRF | 0.856 | 0.064 |
+| Rules (generic) | 0.461 | 0.135 |
+| AfroXLMR | 0.851 ± 0.027 | 0.223 ± 0.121 (range 0.113 to 0.391) |
+
+In-distribution, AfroXLMR, the CRF and the channel-specific rules are close. On new channels every model drops sharply.
+AfroXLMR beats the CRF in all four runs but is unstable. The channel-specific rules were written for those channels,
+so their Split B score is not a fair comparison.
 
 ## Ethical audit
-See `03_ethical_audit.ipynb` **[to be added]**: gender and age requirements in ads, private names and contact data left
-in text, performance gap between Latin-script and Amharic-script entities and between channels, and mitigations.
+Code: `notebooks/03_ethical_audit.ipynb`. Tables: `results/audit_*.csv`.
+
+- **Privacy:** the saved audit record reports landline matches in 7 baseline posts before masking and 0 matches in the final release. Names without an honorific are not covered.
+- **Gender requirements:** of 957 `afriworkamharic` ads, 291 ask for women only and 103 for men only.
+- **Script:** in Split A, job titles score 0.635 ± 0.076 in Amharic script and 0.813 ± 0.041 in Latin script.
+- **Gender-restricted ads (AfroXLMR, Split A):** 0.873 ± 0.019 against 0.905 ± 0.017 for other ads, a small difference.
+- **Invented employers:** on 12 Split B posts with no employer, AfroXLMR predicted one in 33% on average.
+
+Proposed mitigations: label more channels and formats, review restricted ads by hand, show the source span for each
+extracted company, and add an Amharic person-name detector before any wider release.
 
 ## Repository layout
 ```
-.
-├── 02_ner_models.ipynb          rules, CRF, AfroXLMR, evaluation  (runs in Colab)
-├── 03_ethical_audit.ipynb       bias / privacy audit              [to be added]
-├── scripts/
-│   ├── collect_jobs.py          Telegram collector with PII masking
-│   ├── pretag.py                rule-based pre-annotation
-│   ├── build_corrections.py     verified batch annotations (LLM-assisted)
-│   ├── apply_corrections.py     merge corrections into the sheet
-│   └── to_bio.py                annotation sheet → BIO tags (ner_bio.jsonl)
-├── data/
-│   ├── jobs_raw_anonymized.csv  collected posts (anonymized)
-│   ├── provenance.json          channels, dates, counts
-│   ├── annotation_guidelines.md
-│   ├── annotation_sheet.xlsx    final human-corrected labels
-│   ├── corrections_batch1.csv
-│   └── ner_bio.jsonl            model-ready data
-├── results/                     metrics and predictions from the notebook
-├── report/report.pdf
-└── slides/presentation.pdf
+notebooks/   02_ner_models.ipynb, 03_ethical_audit.ipynb
+scripts/     collect_jobs, pretag, build_corrections, apply_corrections, to_bio, privacy_mask
+tests/       test_privacy_mask.py (fabricated data only)
+data/        posts, provenance, guidelines, annotation sheet, corrections, ner_bio.jsonl
+results/     metrics, predictions, audit tables and privacy records
 ```
+`data/jobs_raw_masked.csv` is the audited release file; `jobs_raw_anonymized.csv` currently has the same content.
 
 ## Reproduce
 
@@ -112,8 +110,10 @@ python scripts/to_bio.py data/annotation_sheet.xlsx      # writes data/ner_bio.j
 
 **3. Train and evaluate (Colab, T4 GPU)**
 1. Put the project folder in Google Drive as `MyDrive/Extracting_Amharic_Job_Postings` (edit `PROJECT` in the first cell otherwise).
-2. Open `02_ner_models.ipynb` in Colab, choose a GPU runtime, run all cells.
+2. Open `notebooks/02_ner_models.ipynb` in Colab, choose a GPU runtime, run all cells.
 3. Tables and predictions are written to `results/`.
+
+   **Reproducibility note:** The notebooks contain saved outputs from the reported runs. Model weights and checkpoints are not included in this repository; reproducing the AfroXLMR results requires rerunning training in Colab with a GPU.
 
 **4. (Optional) Re-collect the data.** Requires your own Telegram API credentials from https://my.telegram.org.
 Results will differ because channels keep posting.
@@ -122,6 +122,8 @@ $env:TG_API_ID = "<your id>"; $env:TG_API_HASH = "<your hash>"
 # add public channel usernames to CHANNELS in scripts/collect_jobs.py
 python scripts/collect_jobs.py
 ```
+**5. Audit and tests.** From the repository root, run `python tests/test_privacy_mask.py`. Then open `notebooks/03_ethical_audit.ipynb` in Colab or Jupyter and run its cells (CPU is sufficient).
+
 Never commit `*.session` or `.env` files. A session file is a login to your Telegram account.
 
 ## References

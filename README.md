@@ -11,7 +11,7 @@ and **across channels**, with an ethical audit (bias, privacy, script gap) and p
 
 ## Data Source
 
-**Type: self-collected** (highest credit category), annotated by the author.
+**Type: self-collected**, annotated by the author.
 
 | Item | Details |
 |---|---|
@@ -39,7 +39,7 @@ The saved pre-release privacy audit record reports landline-like phone numbers i
 ### Annotation process
 - Guidelines: `data/annotation_guidelines.md` (includes the consistency rules decided during annotation).
 - Template posts (`afriworkamharic`, `hahujobs`) were **pre-filled by rules** (`scripts/pretag.py`) and corrected by hand.
-  Comparison of the final annotations with the rule-generated pre-tags across 487 sampled `afriworkamharam` posts found 45 changed `JOB_TITLE` labels (9%), 12 changed `COMPANY` labels (2%), and no changed `LOCATION` labels.
+  Comparison of the final annotations with the rule-generated pre-tags across 487 sampled `afriworkamharic` posts found 45 changed `JOB_TITLE` labels (9%), 12 changed `COMPANY` labels (2%), and no changed `LOCATION` labels.
 - A batch of 61 free-text posts was **drafted with LLM assistance** and verified against the post text
   (`scripts/build_corrections.py`, `data/corrections_batch1.csv`). Every label string is checked to appear verbatim in its post.
 - Final labels: `data/annotation_sheet.xlsx` → converted to token-level BIO tags by `scripts/to_bio.py`.
@@ -130,3 +130,4 @@ Never commit `*.session` or `.env` files. A session file is a login to your Tele
 - J. O. Alabi, D. I. Adelani, M. Mosbach, D. Klakow, "Adapting Pre-trained Language Models to African Languages via
   Multilingual Adaptive Fine-Tuning," COLING 2022. (AfroXLMR)
 - `seqeval` (entity-level evaluation) and `sklearn-crfsuite` (CRF).
+

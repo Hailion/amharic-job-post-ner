@@ -6,7 +6,7 @@ Entities: `JOB_TITLE`, `COMPANY`, `LOCATION`.
 Compares **rule-based**, **CRF** and **AfroXLMR** (`Davlan/afro-xlmr-base`) taggers, evaluated in-distribution
 and **across channels**, with an ethical audit (bias, privacy, script gap) and proposed mitigations.
 
-> Course: **ArIn7017** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **Haileamlak Gashaw Alebachew, GSR0079/19** · Instructor: **Girma N. Alemneh (Ph.D)**
+> Course: **ArIn7017** · Assignment 2 (Practical NLP System Project, Project 3) · Student: **Haileamlak Gashaw Alebachew, GSR0079/19** · Instructor: **Dr. Girma Neshir Alemneh (PhD)**
 > Repository: **https://github.com/Hailion/amharic-job-post-ner**
 
 ## Data Source
@@ -32,14 +32,14 @@ limitation, see the ethical audit. Telegram author user IDs, usernames and profi
 
 **Anonymization at collection time.** Phone numbers, e-mail addresses, URLs and @handles are replaced by
 `<PHONE>`, `<EMAIL>`, `<URL>`, `<HANDLE>`. **Names of private individuals are not masked** and may remain in post text.
-The saved pre-release privacy audit record reports landline-like phone numbers in 7 baseline posts (8 matched regions). It records that these were masked before release. The saved audit record reports zero residual matches for the selected email, landline, mobile, and honorific-name patterns in the final release. This does not guarantee removal of all personally identifying information.
+The saved pre-release privacy audit record reports landline-like phone numbers in 7 baseline posts (8 matched regions), which it records as masked before release. It also reports zero residual matches for the selected email, landline, mobile, and honorific-name patterns in the final release. The original baseline file is not included in this repository, so these baseline findings cannot be independently re-verified from the released files. This does not guarantee removal of all personally identifying information.
 
 **Use and license.** The posts belong to their original publishers. No separate dataset license is asserted. Do not assume that public availability grants permission to redistribute or commercially use the posts. For removal requests, contact haileamlakgashaw@gmail.com or open a GitHub issue.
 
 ### Annotation process
 - Guidelines: `data/annotation_guidelines.md` (includes the consistency rules decided during annotation).
 - Template posts (`afriworkamharic`, `hahujobs`) were **pre-filled by rules** (`scripts/pretag.py`) and corrected by hand.
-  On the 487 sampled `afriworkamharic` posts, the final sheet differs from the pre-tags in 45 titles (9%), 12 companies (2%) and 0 locations.
+  Comparison of the final annotations with the rule-generated pre-tags across 487 sampled `afriworkamharam` posts found 45 changed `JOB_TITLE` labels (9%), 12 changed `COMPANY` labels (2%), and no changed `LOCATION` labels.
 - A batch of 61 free-text posts was **drafted with LLM assistance** and verified against the post text
   (`scripts/build_corrections.py`, `data/corrections_batch1.csv`). Every label string is checked to appear verbatim in its post.
 - Final labels: `data/annotation_sheet.xlsx` → converted to token-level BIO tags by `scripts/to_bio.py`.
@@ -73,9 +73,9 @@ AfroXLMR beats the CRF in all four runs but is unstable. The channel-specific ru
 so their Split B score is not a fair comparison.
 
 ## Ethical audit
-Code: `notebooks/03_ethical_audit.ipynb`. Tables: `results/audit_*.csv`.
+Code: `notebooks/03_ethical_audit.ipynb`. It generates the detailed audit tables in `results/`. Selected aggregate tables are included in the repository.
 
-- **Privacy:** the saved audit record reports landline matches in 7 baseline posts before masking and 0 matches in the final release. Names without an honorific are not covered.
+- **Privacy:** the saved audit record reports landline matches in 7 baseline posts before masking and 0 matches in the final release. The original baseline is not included, so the baseline count cannot be independently re-verified. Names without an honorific are not covered.
 - **Gender requirements:** of 957 `afriworkamharic` ads, 291 ask for women only and 103 for men only.
 - **Script:** in Split A, job titles score 0.635 ± 0.076 in Amharic script and 0.813 ± 0.041 in Latin script.
 - **Gender-restricted ads (AfroXLMR, Split A):** 0.873 ± 0.019 against 0.905 ± 0.017 for other ads, a small difference.
@@ -90,7 +90,7 @@ notebooks/   02_ner_models.ipynb, 03_ethical_audit.ipynb
 scripts/     collect_jobs, pretag, build_corrections, apply_corrections, to_bio, privacy_mask
 tests/       test_privacy_mask.py (fabricated data only)
 data/        posts, provenance, guidelines, annotation sheet, corrections, ner_bio.jsonl
-results/     metrics, predictions, audit tables and privacy records
+results/     aggregate metrics and selected audit tables; predictions and detailed outputs are generated locally
 ```
 `data/jobs_raw_masked.csv` is the audited release file; `jobs_raw_anonymized.csv` currently has the same content.
 
@@ -113,7 +113,7 @@ python scripts/to_bio.py data/annotation_sheet.xlsx      # writes data/ner_bio.j
 2. Open `notebooks/02_ner_models.ipynb` in Colab, choose a GPU runtime, run all cells.
 3. Tables and predictions are written to `results/`.
 
-   **Reproducibility note:** The notebooks contain saved outputs from the reported runs. Model weights and checkpoints are not included in this repository; reproducing the AfroXLMR results requires rerunning training in Colab with a GPU.
+   **Reproducibility note:** The notebooks contain saved outputs from the reported runs. The per-post file `results/predictions.jsonl` is generated locally by this notebook and is intentionally excluded from the repository because it contains source tokens and post-level annotations. The ethical-audit notebook depends on this file, so run this model notebook before running the audit. Model weights and checkpoints are not included; reproducing the AfroXLMR results requires rerunning training in Colab with a GPU.
 
 **4. (Optional) Re-collect the data.** Requires your own Telegram API credentials from https://my.telegram.org.
 Results will differ because channels keep posting.
@@ -122,7 +122,7 @@ $env:TG_API_ID = "<your id>"; $env:TG_API_HASH = "<your hash>"
 # add public channel usernames to CHANNELS in scripts/collect_jobs.py
 python scripts/collect_jobs.py
 ```
-**5. Audit and tests.** From the repository root, run `python tests/test_privacy_mask.py`. Then open `notebooks/03_ethical_audit.ipynb` in Colab or Jupyter and run its cells (CPU is sufficient).
+**5. Audit and tests.** After completing step 3 and generating `results/predictions.jsonl`, run `python tests/test_privacy_mask.py` from the repository root. Then open `notebooks/03_ethical_audit.ipynb` in Colab or Jupyter and run its cells (CPU is sufficient).
 
 Never commit `*.session` or `.env` files. A session file is a login to your Telegram account.
 

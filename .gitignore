@@ -1,5 +1,4 @@
-
-*.session
+﻿*.session
 *.session-journal
 .env
 venv/
@@ -9,8 +8,7 @@ out_*/
 data/annotation_sheet_0.xlsx
 .ipynb_checkpoints/
 
-# Partial files
-results/partial_*.json
+# Local experiment artifacts
 private/
 results_run*/
 model_demo/

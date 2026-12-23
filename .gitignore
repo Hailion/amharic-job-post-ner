@@ -8,3 +8,9 @@ out_*/
 *_backup.csv
 data/annotation_sheet_0.xlsx
 .ipynb_checkpoints/
+
+# Partial files
+results/partial_*.json
+private/
+results_run*/
+model_demo/

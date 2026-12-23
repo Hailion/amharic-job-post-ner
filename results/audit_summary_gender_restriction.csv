@@ -1,0 +1,9 @@
+split,model,restricted,mean,std,count,summary
+A_random,AfroXLMR,gender-restricted,0.87275,0.018945096111307194,4,0.873 ± 0.019 (n=4)
+A_random,AfroXLMR,open / unspecified,0.9045000000000001,0.01705872210923196,4,0.905 ± 0.017 (n=4)
+A_random,CRF,gender-restricted,0.857,,1,0.857
+A_random,CRF,open / unspecified,0.897,,1,0.897
+A_random,Rules (channel-specific),gender-restricted,0.941,,1,0.941
+A_random,Rules (channel-specific),open / unspecified,0.967,,1,0.967
+A_random,Rules (generic),gender-restricted,0.562,,1,0.562
+A_random,Rules (generic),open / unspecified,0.517,,1,0.517

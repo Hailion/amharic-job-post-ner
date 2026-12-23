@@ -1,0 +1,71 @@
+split,model,seed,entity,script,gold_mentions,F1
+A_random,AfroXLMR,1,COMPANY,Latin,64,0.916
+A_random,AfroXLMR,1,JOB_TITLE,Latin,97,0.81
+A_random,AfroXLMR,1,LOCATION,Amharic,76,0.987
+A_random,AfroXLMR,1,JOB_TITLE,Amharic,39,0.643
+A_random,AfroXLMR,2,COMPANY,Latin,64,0.915
+A_random,AfroXLMR,2,JOB_TITLE,Latin,97,0.82
+A_random,AfroXLMR,2,LOCATION,Amharic,76,0.98
+A_random,AfroXLMR,2,JOB_TITLE,Amharic,39,0.723
+A_random,AfroXLMR,3,COMPANY,Latin,64,0.901
+A_random,AfroXLMR,3,JOB_TITLE,Latin,97,0.761
+A_random,AfroXLMR,3,LOCATION,Amharic,76,0.974
+A_random,AfroXLMR,3,JOB_TITLE,Amharic,39,0.537
+A_random,AfroXLMR,42,COMPANY,Latin,64,0.915
+A_random,AfroXLMR,42,JOB_TITLE,Latin,97,0.86
+A_random,AfroXLMR,42,LOCATION,Amharic,76,0.974
+A_random,AfroXLMR,42,JOB_TITLE,Amharic,39,0.635
+A_random,CRF,0,COMPANY,Latin,64,0.928
+A_random,CRF,0,JOB_TITLE,Latin,97,0.76
+A_random,CRF,0,LOCATION,Amharic,76,0.987
+A_random,CRF,0,JOB_TITLE,Amharic,39,0.656
+A_random,Rules (channel-specific),0,COMPANY,Latin,64,0.952
+A_random,Rules (channel-specific),0,JOB_TITLE,Latin,97,0.886
+A_random,Rules (channel-specific),0,LOCATION,Amharic,76,0.987
+A_random,Rules (channel-specific),0,JOB_TITLE,Amharic,39,0.615
+A_random,Rules (generic),0,COMPANY,Latin,64,0.376
+A_random,Rules (generic),0,JOB_TITLE,Latin,97,0.128
+A_random,Rules (generic),0,LOCATION,Amharic,76,0.98
+A_random,Rules (generic),0,JOB_TITLE,Amharic,39,0.0
+B_cross_channel,AfroXLMR,1,LOCATION,Amharic,19,0.286
+B_cross_channel,AfroXLMR,1,JOB_TITLE,Amharic,160,0.144
+B_cross_channel,AfroXLMR,1,COMPANY,Amharic,22,0.204
+B_cross_channel,AfroXLMR,1,COMPANY,Latin,47,0.333
+B_cross_channel,AfroXLMR,1,JOB_TITLE,Latin,39,0.077
+B_cross_channel,AfroXLMR,1,LOCATION,Latin,26,0.0
+B_cross_channel,AfroXLMR,2,LOCATION,Amharic,19,0.312
+B_cross_channel,AfroXLMR,2,JOB_TITLE,Amharic,160,0.024
+B_cross_channel,AfroXLMR,2,COMPANY,Amharic,22,0.122
+B_cross_channel,AfroXLMR,2,COMPANY,Latin,47,0.333
+B_cross_channel,AfroXLMR,2,JOB_TITLE,Latin,39,0.048
+B_cross_channel,AfroXLMR,2,LOCATION,Latin,26,0.0
+B_cross_channel,AfroXLMR,3,JOB_TITLE,Amharic,160,0.187
+B_cross_channel,AfroXLMR,3,COMPANY,Amharic,22,0.049
+B_cross_channel,AfroXLMR,3,LOCATION,Amharic,19,0.27
+B_cross_channel,AfroXLMR,3,COMPANY,Latin,47,0.58
+B_cross_channel,AfroXLMR,3,JOB_TITLE,Latin,39,0.125
+B_cross_channel,AfroXLMR,3,LOCATION,Latin,26,0.0
+B_cross_channel,AfroXLMR,42,JOB_TITLE,Amharic,160,0.323
+B_cross_channel,AfroXLMR,42,LOCATION,Amharic,19,0.25
+B_cross_channel,AfroXLMR,42,COMPANY,Amharic,22,0.186
+B_cross_channel,AfroXLMR,42,COMPANY,Latin,47,0.727
+B_cross_channel,AfroXLMR,42,JOB_TITLE,Latin,39,0.264
+B_cross_channel,AfroXLMR,42,LOCATION,Latin,26,0.634
+B_cross_channel,CRF,0,LOCATION,Amharic,19,0.261
+B_cross_channel,CRF,0,JOB_TITLE,Amharic,160,0.06
+B_cross_channel,CRF,0,COMPANY,Amharic,22,0.0
+B_cross_channel,CRF,0,COMPANY,Latin,47,0.0
+B_cross_channel,CRF,0,JOB_TITLE,Latin,39,0.125
+B_cross_channel,CRF,0,LOCATION,Latin,26,0.0
+B_cross_channel,Rules (channel-specific),0,LOCATION,Amharic,19,0.581
+B_cross_channel,Rules (channel-specific),0,JOB_TITLE,Amharic,160,0.441
+B_cross_channel,Rules (channel-specific),0,COMPANY,Amharic,22,0.083
+B_cross_channel,Rules (channel-specific),0,COMPANY,Latin,47,0.874
+B_cross_channel,Rules (channel-specific),0,JOB_TITLE,Latin,39,0.462
+B_cross_channel,Rules (channel-specific),0,LOCATION,Latin,26,0.962
+B_cross_channel,Rules (generic),0,LOCATION,Amharic,19,0.562
+B_cross_channel,Rules (generic),0,JOB_TITLE,Amharic,160,0.024
+B_cross_channel,Rules (generic),0,COMPANY,Amharic,22,0.08
+B_cross_channel,Rules (generic),0,COMPANY,Latin,47,0.0
+B_cross_channel,Rules (generic),0,JOB_TITLE,Latin,39,0.462
+B_cross_channel,Rules (generic),0,LOCATION,Latin,26,0.0

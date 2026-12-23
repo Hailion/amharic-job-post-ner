@@ -1,0 +1,41 @@
+split,model,entity,script,mean,std,count,summary
+A_random,AfroXLMR,COMPANY,Latin,0.9117500000000001,0.007182153808805064,4,0.912 ± 0.007 (n=4)
+A_random,AfroXLMR,JOB_TITLE,Amharic,0.6345000000000001,0.07618180010124903,4,0.635 ± 0.076 (n=4)
+A_random,AfroXLMR,JOB_TITLE,Latin,0.81275,0.0407052412677614,4,0.813 ± 0.041 (n=4)
+A_random,AfroXLMR,LOCATION,Amharic,0.97875,0.006184658438426549,4,0.979 ± 0.006 (n=4)
+A_random,CRF,COMPANY,Latin,0.928,,1,0.928
+A_random,CRF,JOB_TITLE,Amharic,0.656,,1,0.656
+A_random,CRF,JOB_TITLE,Latin,0.76,,1,0.760
+A_random,CRF,LOCATION,Amharic,0.987,,1,0.987
+A_random,Rules (channel-specific),COMPANY,Latin,0.952,,1,0.952
+A_random,Rules (channel-specific),JOB_TITLE,Amharic,0.615,,1,0.615
+A_random,Rules (channel-specific),JOB_TITLE,Latin,0.886,,1,0.886
+A_random,Rules (channel-specific),LOCATION,Amharic,0.987,,1,0.987
+A_random,Rules (generic),COMPANY,Latin,0.376,,1,0.376
+A_random,Rules (generic),JOB_TITLE,Amharic,0.0,,1,0.000
+A_random,Rules (generic),JOB_TITLE,Latin,0.128,,1,0.128
+A_random,Rules (generic),LOCATION,Amharic,0.98,,1,0.980
+B_cross_channel,AfroXLMR,COMPANY,Amharic,0.14024999999999999,0.07027742643741776,4,0.140 ± 0.070 (n=4)
+B_cross_channel,AfroXLMR,COMPANY,Latin,0.49324999999999997,0.19452913235125818,4,0.493 ± 0.195 (n=4)
+B_cross_channel,AfroXLMR,JOB_TITLE,Amharic,0.16949999999999998,0.12340853563131957,4,0.169 ± 0.123 (n=4)
+B_cross_channel,AfroXLMR,JOB_TITLE,Latin,0.1285,0.09575141426283654,4,0.129 ± 0.096 (n=4)
+B_cross_channel,AfroXLMR,LOCATION,Amharic,0.27949999999999997,0.026197964297504733,4,0.279 ± 0.026 (n=4)
+B_cross_channel,AfroXLMR,LOCATION,Latin,0.1585,0.317,4,0.159 ± 0.317 (n=4)
+B_cross_channel,CRF,COMPANY,Amharic,0.0,,1,0.000
+B_cross_channel,CRF,COMPANY,Latin,0.0,,1,0.000
+B_cross_channel,CRF,JOB_TITLE,Amharic,0.06,,1,0.060
+B_cross_channel,CRF,JOB_TITLE,Latin,0.125,,1,0.125
+B_cross_channel,CRF,LOCATION,Amharic,0.261,,1,0.261
+B_cross_channel,CRF,LOCATION,Latin,0.0,,1,0.000
+B_cross_channel,Rules (channel-specific),COMPANY,Amharic,0.083,,1,0.083
+B_cross_channel,Rules (channel-specific),COMPANY,Latin,0.874,,1,0.874
+B_cross_channel,Rules (channel-specific),JOB_TITLE,Amharic,0.441,,1,0.441
+B_cross_channel,Rules (channel-specific),JOB_TITLE,Latin,0.462,,1,0.462
+B_cross_channel,Rules (channel-specific),LOCATION,Amharic,0.581,,1,0.581
+B_cross_channel,Rules (channel-specific),LOCATION,Latin,0.962,,1,0.962
+B_cross_channel,Rules (generic),COMPANY,Amharic,0.08,,1,0.080
+B_cross_channel,Rules (generic),COMPANY,Latin,0.0,,1,0.000
+B_cross_channel,Rules (generic),JOB_TITLE,Amharic,0.024,,1,0.024
+B_cross_channel,Rules (generic),JOB_TITLE,Latin,0.462,,1,0.462
+B_cross_channel,Rules (generic),LOCATION,Amharic,0.562,,1,0.562
+B_cross_channel,Rules (generic),LOCATION,Latin,0.0,,1,0.000

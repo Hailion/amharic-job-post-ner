@@ -1,0 +1,4 @@
+gender,count,median,mean
+female only,79,12000.0,13284.0
+male only,19,10000.0,14553.0
+unspecified,86,19114.0,25205.0

@@ -1,0 +1,13 @@
+split,model,channel,mean,std,count,summary
+A_random,AfroXLMR,afriworkamharic,0.8915,0.01047218538160336,4,0.891 ± 0.010 (n=4)
+A_random,CRF,afriworkamharic,0.881,,1,0.881
+A_random,Rules (channel-specific),afriworkamharic,0.957,,1,0.957
+A_random,Rules (generic),afriworkamharic,0.536,,1,0.536
+B_cross_channel,AfroXLMR,hahujobs,0.374,0.23639937958181417,4,0.374 ± 0.236 (n=4)
+B_cross_channel,AfroXLMR,sera7,0.1275,0.034317148288671454,4,0.128 ± 0.034 (n=4)
+B_cross_channel,CRF,hahujobs,0.087,,1,0.087
+B_cross_channel,CRF,sera7,0.053,,1,0.053
+B_cross_channel,Rules (channel-specific),hahujobs,0.995,,1,0.995
+B_cross_channel,Rules (channel-specific),sera7,0.192,,1,0.192
+B_cross_channel,Rules (generic),hahujobs,0.0,,1,0.000
+B_cross_channel,Rules (generic),sera7,0.192,,1,0.192

@@ -1,0 +1,9 @@
+split,model,mean,std,count,summary
+A_random,AfroXLMR,15.0,7.0710678118654755,4,15.000 ± 7.071 (n=4)
+A_random,CRF,5.0,,1,5.000
+A_random,Rules (channel-specific),5.0,,1,5.000
+A_random,Rules (generic),0.0,,1,0.000
+B_cross_channel,AfroXLMR,33.325,11.785124804882917,4,33.325 ± 11.785 (n=4)
+B_cross_channel,CRF,0.0,,1,0.000
+B_cross_channel,Rules (channel-specific),16.7,,1,16.700
+B_cross_channel,Rules (generic),8.3,,1,8.300

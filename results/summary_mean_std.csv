@@ -1,0 +1,11 @@
+,,P,P,R,R,F1,F1
+,,mean,std,mean,std,mean,std
+split,model,,,,,,
+A_random,AfroXLMR,0.8192,0.0296,0.8851,0.024,0.8509,0.0267
+A_random,CRF,0.9194,,0.8,,0.8555,
+A_random,Rules (channel-specific),0.9094,,0.8456,,0.8764,
+A_random,Rules (generic),0.7132,,0.3404,,0.4608,
+B_cross_channel,AfroXLMR,0.3884,0.0915,0.1625,0.1077,0.2231,0.1205
+B_cross_channel,CRF,0.5,,0.0344,,0.0643,
+B_cross_channel,Rules (channel-specific),0.8418,,0.4156,,0.5565,
+B_cross_channel,Rules (generic),0.4902,,0.0781,,0.1348,

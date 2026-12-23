@@ -14,3 +14,7 @@ results/partial_*.json
 private/
 results_run*/
 model_demo/
+
+# Per-post predictions and intermediate model outputs
+results/predictions.jsonl
+results/partial_*.json

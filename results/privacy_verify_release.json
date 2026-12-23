@@ -1,0 +1,38 @@
+{
+  "mode": "verify-release",
+  "release_file": "jobs_raw_masked.csv",
+  "release_sha256": "E55EF1B7F8B1661C5F7D299A7C98180DCE9D5C298C117FDF0A659949C730B2E6",
+  "rows": 1091,
+  "columns": [
+    "id",
+    "channel",
+    "date",
+    "text"
+  ],
+  "residual_in_release": {
+    "email": {
+      "posts": 0,
+      "regions": 0
+    },
+    "landline": {
+      "posts": 0,
+      "regions": 0
+    },
+    "mobile": {
+      "posts": 0,
+      "regions": 0
+    },
+    "honorific_name": {
+      "posts": 0,
+      "regions": 0
+    }
+  },
+  "placeholders_in_release": {
+    "<PHONE>": 61,
+    "<EMAIL>": 16,
+    "<URL>": 91,
+    "<HANDLE>": 2968,
+    "<PERSON>": 0
+  },
+  "idempotent": true
+}

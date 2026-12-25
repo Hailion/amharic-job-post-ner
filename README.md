@@ -86,8 +86,9 @@ extracted company, and add an Amharic person-name detector before any wider rele
 
 ## Repository layout
 ```
-notebooks/   02_ner_models.ipynb, 03_ethical_audit.ipynb
+notebooks/   02_ner_models.ipynb, 03_ethical_audit.ipynb, 04_demo.ipynb
 scripts/     collect_jobs, pretag, build_corrections, apply_corrections, to_bio, privacy_mask
+app.py       offline Gradio demo (uses a locally saved model)
 tests/       test_privacy_mask.py (fabricated data only)
 data/        posts, provenance, guidelines, annotation sheet, corrections, ner_bio.jsonl
 results/     aggregate metrics and selected audit tables; predictions and detailed outputs are generated locally
@@ -115,14 +116,23 @@ python scripts/to_bio.py data/annotation_sheet.xlsx      # writes data/ner_bio.j
 
    **Reproducibility note:** The notebooks contain saved outputs from the reported runs. The per-post file `results/predictions.jsonl` is generated locally by this notebook and is intentionally excluded from the repository because it contains source tokens and post-level annotations. The ethical-audit notebook depends on this file, so run this model notebook before running the audit. Model weights and checkpoints are not included; reproducing the AfroXLMR results requires rerunning training in Colab with a GPU.
 
-**4. (Optional) Re-collect the data.** Requires your own Telegram API credentials from https://my.telegram.org.
+**4. Run the interactive demo (optional).**
+1. In Colab, open `notebooks/04_demo.ipynb`, choose a T4 GPU runtime, and run all cells. The notebook trains a demo model on the Split A training data if one has not already been saved, then stores it in `model_demo/` in the Drive project folder.
+2. Copy or download that `model_demo/` folder into the project root on your computer. It is about 1 GB and is excluded from Git.
+3. With the project environment from step 1 active, run:
+   ```powershell
+   python app.py
+   ```
+   The app runs locally and loads the saved model without downloading model files. Use **Confirm and save** to append reviewed fields to `private/demo_reviews.csv`; this local folder is excluded from Git.
+
+**5. (Optional) Re-collect the data.** Requires your own Telegram API credentials from https://my.telegram.org.
 Results will differ because channels keep posting.
 ```powershell
 $env:TG_API_ID = "<your id>"; $env:TG_API_HASH = "<your hash>"
 # add public channel usernames to CHANNELS in scripts/collect_jobs.py
 python scripts/collect_jobs.py
 ```
-**5. Audit and tests.** After completing step 3 and generating `results/predictions.jsonl`, run `python tests/test_privacy_mask.py` from the repository root. Then open `notebooks/03_ethical_audit.ipynb` in Colab or Jupyter and run its cells (CPU is sufficient).
+**6. Audit and tests.** After completing step 3 and generating `results/predictions.jsonl`, run `python tests/test_privacy_mask.py` from the repository root. Then open `notebooks/03_ethical_audit.ipynb` in Colab or Jupyter and run its cells (CPU is sufficient).
 
 Never commit `*.session` or `.env` files. A session file is a login to your Telegram account.
 
